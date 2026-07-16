@@ -1,0 +1,254 @@
+{
+  "Incompatibilities": [
+    {
+      "ModA": "Solitude Expansion.esp",
+      "ModB": "Open Cities Skyrim.esp",
+      "Reason": "Requires the Solitude Expansion Open Cities Patch."
+    },
+    {
+      "ModA": "JKs Skyrim.esp",
+      "ModB": "Open Cities Skyrim.esp",
+      "Reason": "Requires JK's Open Cities Patch SSE."
+    },
+    {
+      "ModA": "RS Children Overhaul.esp",
+      "ModB": "Unofficial Skyrim Special Edition Patch.esp",
+      "Reason": "Select USSEP Patch for RS Children Overhaul."
+    },
+    {
+      "ModA": "Immersive World Encounters SE.esp",
+      "ModB": "RS Children Overhaul.esp",
+      "Reason": "Requires the RS Children Patch."
+    },
+    {
+      "ModA": "Immersive World Encounters SE.esp",
+      "ModB": "Open Cities Skyrim.esp",
+      "Reason": "Requires the Open Cities Patch."
+    },
+    {
+      "ModA": "Skyrim 3D Furniture.esp",
+      "ModB": "SMIM-SE-Merged-All.esp",
+      "Reason": "Requires the Skyrim 3D Furniture SMIM Patch."
+    },
+    {
+      "ModA": "WetandCold.esp",
+      "ModB": "TrueStormsSE.esp",
+      "Reason": "Requires the True Storms Wet and Cold Patch."
+    },
+    {
+      "ModA": "Cloaks.esp",
+      "ModB": "Unofficial Skyrim Special Edition Patch.esp",
+      "Reason": "Requires the USSEP Patch selected in the installer."
+    },
+    {
+      "ModA": "Immersive Citizens - AI Overhaul.esp",
+      "ModB": "Open Cities Skyrim.esp",
+      "Reason": "Requires Patches for Open Cities."
+    },
+    {
+      "ModA": "Immersive Citizens - AI Overhaul.esp",
+      "ModB": "Enhanced Lighting for ENB.esp",
+      "Reason": "Requires patch if using this lighting solution."
+    },
+    {
+      "ModA": "Snazzy Furniture and Clutter Overhaul SE.esp",
+      "ModB": "Alternate Start - Live Another Life.esp",
+      "Reason": "Requires patches for Alternate Start."
+    },
+    {
+      "ModA": "Snazzy Furniture and Clutter Overhaul SE.esp",
+      "ModB": "Cutting Room Floor.esp",
+      "Reason": "Requires patches for Cutting Room Floor."
+    },
+    {
+      "ModA": "Snazzy Furniture and Clutter Overhaul SE.esp",
+      "ModB": "Immersive Citizens - AI Overhaul.esp",
+      "Reason": "Requires patches for Immersive Citizens."
+    },
+    {
+      "ModA": "Landscape Fixes For Grass Mods.esp",
+      "ModB": "Alternate Start - Live Another Life.esp",
+      "Reason": "Requires Alternate Start LAL Patch."
+    },
+    {
+      "ModA": "Landscape Fixes For Grass Mods.esp",
+      "ModB": "Cutting Room Floor.esp",
+      "Reason": "Requires Cutting Room Floor Patch."
+    },
+    {
+      "ModA": "Landscape Fixes For Grass Mods.esp",
+      "ModB": "Immersive Citizens - AI Overhaul.esp",
+      "Reason": "Requires Immersive Citizens Patch."
+    },
+    {
+      "ModA": "Landscape Fixes For Grass Mods.esp",
+      "ModB": "Helgen Reborn.esp",
+      "Reason": "Requires Helgen Reborn Patch."
+    },
+    {
+      "ModA": "Landscape Fixes For Grass Mods.esp",
+      "ModB": "JKs Skyrim.esp",
+      "Reason": "Requires Jk's Towns Patch."
+    },
+    {
+      "ModA": "W.E.B.S SE.esp",
+      "ModB": "ELFX.esp",
+      "Reason": "Requires W.E.B.S SE Lighting Mod Patch."
+    },
+    {
+      "ModA": "Realistic Water Two.esp",
+      "ModB": "JKs Skyrim.esp",
+      "Reason": "Requires JK's Skyrim Realistic Water Two Patch."
+    },
+    {
+      "ModA": "JKs Skyrim.esp",
+      "ModB": "Skyrim 3D Trees.esp",
+      "Reason": "Requires JK's Skyrim 3D Trees Patch."
+    },
+    {
+      "ModA": "Blowing in the Wind.esp",
+      "ModB": "Lanterns of Skyrim.esp",
+      "Reason": "Requires Lanterns of Skyrim Patch."
+    },
+    {
+      "ModA": "Blowing in the Wind.esp",
+      "ModB": "JKs Skyrim.esp",
+      "Reason": "Requires The JK's Patch."
+    },
+    {
+      "ModA": "Blowing in the Wind.esp",
+      "ModB": "Helgen Reborn.esp",
+      "Reason": "Requires Helgen Reborn Patch."
+    },
+    {
+      "ModA": "Blowing in the Wind.esp",
+      "ModB": "SMIM-SE-Merged-All.esp",
+      "Reason": "Requires SMIM Merged All Patch."
+    },
+    {
+      "ModA": "Vivid Weathers.esp",
+      "ModB": "TrueStormsSE.esp",
+      "Reason": "Requires Vivid Weathers True Storms Compatibility Patch."
+    },
+    {
+      "ModA": "Obsidian Weathers.esp",
+      "ModB": "TrueStormsSE.esp",
+      "Reason": "Requires Obsidian Weathers True Storms Compatibility Patch."
+    },
+    {
+      "ModA": "Skyrim Revamped.esp",
+      "ModB": "Summermyst - Enchantments of Skyrim.esp",
+      "Reason": "Requires Skyrim Revamped - Summermyst compatibility patch."
+    },
+    {
+      "ModA": "Equippable Tomes.esp",
+      "ModB": "Campfire.esp",
+      "Reason": "Requires Equippable Tomes - Campfire patch."
+    },
+    {
+      "ModA": "Deep_Elf_Race.esm",
+      "ModB": "Immersive Jewelry.esp",
+      "Reason": "Requires Deep_Elf_Immersive_Jewelry_Patch.esp."
+    },
+    {
+      "ModA": "Enhanced Bound Weapons.esp",
+      "ModB": "Ordinator - Perks of Skyrim.esp",
+      "Reason": "Requires Enhanced Bound Weapons - Ordinator patch."
+    },
+    {
+      "ModA": "Apocalypse - Magic of Skyrim.esp",
+      "ModB": "Ordinator - Perks of Skyrim.esp",
+      "Reason": "Requires Apocalypse - Ordinator Compatibility patch."
+    },
+    {
+      "ModA": "Multiple Enchantments.esp",
+      "ModB": "Ordinator - Perks of Skyrim.esp",
+      "Reason": "Requires Multiple Enchantments - Ordinator patch."
+    },
+    {
+      "ModA": "CFTO.esp",
+      "ModB": "Immersive Citizens - AI Overhaul.esp",
+      "Reason": "Requires CFTO - Immersive Citizens patch."
+    },
+    {
+      "ModA": "Holds The City Overhaul.esp",
+      "ModB": "CFTO.esp",
+      "Reason": "Requires Holds - CFTO patch."
+    },
+    {
+      "ModA": "LegacyoftheDragonborn.esp",
+      "ModB": "Immersive Weapons.esp",
+      "Reason": "Requires DBM_IW_Patch.esp."
+    },
+    {
+      "ModA": "LegacyoftheDragonborn.esp",
+      "ModB": "Tools of Kagrenac.esp",
+      "Reason": "Requires DBM_TOK_Patch.esp."
+    },
+    {
+      "ModA": "LegacyoftheDragonborn.esp",
+      "ModB": "Cutting Room Floor.esp",
+      "Reason": "Requires DBM_CRF_Patch.esp."
+    },
+    {
+      "ModA": "LegacyoftheDragonborn.esp",
+      "ModB": "Weapons Armor Clothing & Clutter Fixes.esp",
+      "Reason": "Requires DBM_WACCF_Patch.esp."
+    },
+    {
+      "ModA": "LegacyoftheDragonborn.esp",
+      "ModB": "AetheriumWeapons.esp",
+      "Reason": "Requires DBM_AetheriumWeapons_Patch.esp."
+    },
+    {
+      "ModA": "LegacyoftheDragonborn.esp",
+      "ModB": "Wintersun - Faiths of Skyrim.esp",
+      "Reason": "Requires DBM_Wintersun_Patch.esp."
+    },
+    {
+      "ModA": "LegacyoftheDragonborn.esp",
+      "ModB": "MoonAndStar_MAS.esp",
+      "Reason": "Requires DBM_MAS_Patch.esp."
+    },
+    {
+      "ModA": "LegacyoftheDragonborn.esp",
+      "ModB": "Falskaar.esp",
+      "Reason": "Requires DBM_Falskaar_Patch.esp."
+    },
+    {
+      "ModA": "LegacyoftheDragonborn.esp",
+      "ModB": "notice board.esp",
+      "Reason": "Requires DBM_NoticeBoard_Patch.esp."
+    },
+    {
+      "ModA": "LegacyoftheDragonborn.esp",
+      "ModB": "Wyrmstooth.esp",
+      "Reason": "Requires DBM_Wyrmstooth_Patch.esp."
+    },
+    {
+      "ModA": "LegacyoftheDragonborn.esp",
+      "ModB": "Skyrim Revamped Complete Enemy Overhaul.esp",
+      "Reason": "Requires DBM_SRCEO_Patch.esp."
+    },
+    {
+      "ModA": "Deadly Dragons.esp",
+      "ModB": "Diverse Dragons Collection SE.esp",
+      "Reason": "Requires Deadly Dragons - Diverse Dragons patch."
+    },
+    {
+      "ModA": "LegacyoftheDragonborn.esp",
+      "ModB": "The Gray Cowl of Nocturnal.esp",
+      "Reason": "Requires DBM_TheGrayCowlofNocturnal_Patch.esp."
+    },
+    {
+      "ModA": "Holds The City Overhaul.esp",
+      "ModB": "LegacyoftheDragonborn.esp",
+      "Reason": "Requires Holds - Legacy Of The Dragonborn patch."
+    },
+    {
+      "ModA": "Holds The City Overhaul.esp",
+      "ModB": "Holidays.esp",
+      "Reason": "Requires Holds - Holidays patch."
+    }
+  ]
+}
